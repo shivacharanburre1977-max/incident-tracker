@@ -1,0 +1,98 @@
+[
+  {
+    "id": "INC001",
+    "title": "Database connection timeout",
+    "description": "Production database is down and unreachable",
+    "reported_by": "user1",
+    "timestamp": "2025-04-01T10:00:00",
+    "assigned_team": "DB Team"
+  },
+  {
+    "id": "INC002",
+    "title": "Suspicious login attempt detected",
+    "description": "Multiple failed logins from unknown IP",
+    "reported_by": "user2",
+    "timestamp": "2025-04-01T11:00:00",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC003",
+    "title": "Server not reachable",
+    "description": "Application server unreachable over network",
+    "reported_by": "user3",
+    "timestamp": "2025-04-01T12:00:00",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC004",
+    "title": "Application error occurred",
+    "description": "Unhandled exception in application",
+    "reported_by": "user4",
+    "timestamp": "2025-04-01T13:00:00",
+    "assigned_team": "App Team"
+  },
+  {
+    "id": "INC005",
+    "title": "Slow system performance",
+    "description": "System is running slow and degraded",
+    "reported_by": "user5",
+    "timestamp": "2025-04-01T14:00:00",
+    "assigned_team": "Infra Team"
+  },
+  {
+    "id": "INC006",
+    "title": "Network latency issue",
+    "description": "High latency in network packets",
+    "reported_by": "user6",
+    "timestamp": "2025-04-01T15:00:00",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC007",
+    "title": "Unauthorized access attempt",
+    "description": "Possible security breach detected",
+    "reported_by": "user7",
+    "timestamp": "2025-04-01T16:00:00",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC008",
+    "title": "HTTP 500 error",
+    "description": "Internal server error in application",
+    "reported_by": "user8",
+    "timestamp": "2025-04-01T17:00:00",
+    "assigned_team": "App Team"
+  },
+  {
+    "id": "INC009",
+    "title": "Firewall blocking traffic",
+    "description": "Network firewall blocking valid requests",
+    "reported_by": "user9",
+    "timestamp": "2025-04-01T18:00:00",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC010",
+    "title": "Malware detected",
+    "description": "System infected with malware",
+    "reported_by": "user10",
+    "timestamp": "2025-04-01T19:00:00",
+    "assigned_team": "Security Team"
+  },
+  {
+    "id": "INC011",
+    "title": "Intermittent connectivity",
+    "description": "Network is unstable and intermittent",
+    "reported_by": "user11",
+    "timestamp": "2025-04-01T20:00:00",
+    "assigned_team": "Network Team"
+  },
+  {
+    "id": "INC012",
+    "title": "Application warning",
+    "description": "Minor warning in logs",
+    "reported_by": "user12",
+    "timestamp": "2025-04-01T21:00:00",
+    "assigned_team": "App Team"
+  }
+]

@@ -1,0 +1,414 @@
+
+        <html>
+        <head>
+            <title>Incident Report</title>
+            <style>
+                body {
+                    font-family: Arial, sans-serif;
+                    background: #f4f6f9;
+                    margin: 0;
+                    padding: 0;
+                }
+
+                .header {
+                    background: #1f3c6d;
+                    color: white;
+                    padding: 20px 40px;
+                    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+                }
+
+                .header h1 {
+                    margin: 0;
+                    font-size: 28px;
+                }
+
+                .header p {
+                    margin-top: 8px;
+                    font-size: 14px;
+                    color: #dcdcdc;
+                }
+
+                .container {
+                    width: 90%;
+                    margin: 30px auto;
+                }
+
+                .section {
+                    background: white;
+                    padding: 25px;
+                    border-radius: 12px;
+                    margin-bottom: 25px;
+                    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+                }
+
+                .section h2 {
+                    color: #1f3c6d;
+                    margin-bottom: 20px;
+                    border-bottom: 2px solid #eee;
+                    padding-bottom: 10px;
+                }
+
+                .cards {
+                    display: flex;
+                    gap: 20px;
+                    flex-wrap: wrap;
+                }
+
+                .card {
+                    background: #fafafa;
+                    border: 1px solid #ddd;
+                    border-radius: 10px;
+                    padding: 20px;
+                    width: 150px;
+                    text-align: center;
+                    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+                }
+
+                .card h3 {
+                    margin: 0;
+                    font-size: 32px;
+                    color: #d35400;
+                }
+
+                .card p {
+                    margin-top: 8px;
+                    color: #666;
+                }
+
+                .badge-container {
+                    margin: 15px 0;
+                }
+
+                .badge {
+                    display: inline-block;
+                    padding: 8px 15px;
+                    margin: 5px;
+                    border-radius: 20px;
+                    font-size: 14px;
+                    font-weight: bold;
+                }
+
+                .type {
+                    background: #e3f2fd;
+                    color: #1565c0;
+                }
+
+                .severity {
+                    background: #fff3cd;
+                    color: #d68910;
+                }
+
+                .team {
+                    background: #fce4ec;
+                    color: #ad1457;
+                }
+
+                table {
+                    width: 100%;
+                    border-collapse: collapse;
+                    background: white;
+                    border-radius: 10px;
+                    overflow: hidden;
+                }
+
+                th {
+                    background: #1f3c6d;
+                    color: white;
+                    padding: 12px;
+                }
+
+                td {
+                    padding: 12px;
+                    border-bottom: 1px solid #eee;
+                }
+
+                tr:hover {
+                    background: #f9f9f9;
+                }
+
+                /* Severity color badges */
+                .severity-badge {
+                    padding: 6px 14px;
+                    border-radius: 20px;
+                    font-size: 12px;
+                    font-weight: bold;
+                    display: inline-block;
+                    text-transform: uppercase;
+                }
+
+                .critical {
+                    background: #fde2e2;
+                    color: #c0392b;
+                }
+
+                .high {
+                    background: #ffe5cc;
+                    color: #d35400;
+                }
+
+                .medium {
+                    background: #fff3cd;
+                    color: #b8860b;
+                }
+
+                .low {
+                    background: #d4edda;
+                    color: #1e8449;
+                }
+            </style>
+        </head>
+
+        <body>
+
+        <div class="header">
+            <h1> IT Incident Auto-Triage Report</h1>
+            <p>Total Incidents: 12</p>
+        </div>
+
+        <div class="container">
+
+            <div class="section">
+                <h2>Summary</h2>
+                <div class="cards">
+
+                    <div class="card">
+                        <h3>12</h3>
+                        <p>Total Incidents</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>2</h3>
+                        <p>Critical</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>2</h3>
+                        <p>High</p>
+                    </div>
+
+                    <div class="card">
+                        <h3>3</h3>
+                        <p>Security Threats</p>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Breakdown by Type</h2>
+                <div class="badge-container">
+        <span class='badge type'>network: 5</span><span class='badge type'>security: 3</span><span class='badge type'>app: 4</span>
+                </div>
+
+                <h2>Breakdown by Severity</h2>
+                <div class="badge-container">
+        <span class='badge severity'>critical: 2</span><span class='badge severity'>high: 2</span><span class='badge severity'>low: 5</span><span class='badge severity'>medium: 3</span>
+                </div>
+
+                <h2>Breakdown by Team</h2>
+                <div class="badge-container">
+        <span class='badge team'>DB Team: 1</span><span class='badge team'>Security Team: 3</span><span class='badge team'>Network Team: 4</span><span class='badge team'>App Team: 3</span><span class='badge team'>Infra Team: 1</span>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Incident Details</h2>
+                <table>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Type</th>
+                        <th>Severity</th>
+                        <th>Team</th>
+                        <th>SNOW</th>
+                        <th>Jira</th>
+                        <th>Azure</th>
+                    </tr>
+        
+                    <tr>
+                        <td>INC001</td>
+                        <td>Database connection timeout</td>
+                        <td>network</td>
+                        <td>
+                            <span class="severity-badge critical">
+                                critical
+                            </span>
+                        </td>
+                        <td>DB Team</td>
+                        <td>MOCK-SNOW-INC001</td>
+                        <td>MOCK-JIRA-INC001</td>
+                        <td>MOCK-AZURE-INC001</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC002</td>
+                        <td>Suspicious login attempt detected</td>
+                        <td>security</td>
+                        <td>
+                            <span class="severity-badge high">
+                                high
+                            </span>
+                        </td>
+                        <td>Security Team</td>
+                        <td>MOCK-SNOW-INC002</td>
+                        <td>MOCK-JIRA-INC002</td>
+                        <td>MOCK-AZURE-INC002</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC003</td>
+                        <td>Server not reachable</td>
+                        <td>network</td>
+                        <td>
+                            <span class="severity-badge high">
+                                high
+                            </span>
+                        </td>
+                        <td>Network Team</td>
+                        <td>MOCK-SNOW-INC003</td>
+                        <td>MOCK-JIRA-INC003</td>
+                        <td>MOCK-AZURE-INC003</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC004</td>
+                        <td>Application error occurred</td>
+                        <td>app</td>
+                        <td>
+                            <span class="severity-badge low">
+                                low
+                            </span>
+                        </td>
+                        <td>App Team</td>
+                        <td>MOCK-SNOW-INC004</td>
+                        <td>MOCK-JIRA-INC004</td>
+                        <td>MOCK-AZURE-INC004</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC005</td>
+                        <td>Slow system performance</td>
+                        <td>app</td>
+                        <td>
+                            <span class="severity-badge medium">
+                                medium
+                            </span>
+                        </td>
+                        <td>Infra Team</td>
+                        <td>MOCK-SNOW-INC005</td>
+                        <td>MOCK-JIRA-INC005</td>
+                        <td>MOCK-AZURE-INC005</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC006</td>
+                        <td>Network latency issue</td>
+                        <td>network</td>
+                        <td>
+                            <span class="severity-badge low">
+                                low
+                            </span>
+                        </td>
+                        <td>Network Team</td>
+                        <td>MOCK-SNOW-INC006</td>
+                        <td>MOCK-JIRA-INC006</td>
+                        <td>MOCK-AZURE-INC006</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC007</td>
+                        <td>Unauthorized access attempt</td>
+                        <td>security</td>
+                        <td>
+                            <span class="severity-badge critical">
+                                critical
+                            </span>
+                        </td>
+                        <td>Security Team</td>
+                        <td>MOCK-SNOW-INC007</td>
+                        <td>MOCK-JIRA-INC007</td>
+                        <td>MOCK-AZURE-INC007</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC008</td>
+                        <td>HTTP 500 error</td>
+                        <td>app</td>
+                        <td>
+                            <span class="severity-badge low">
+                                low
+                            </span>
+                        </td>
+                        <td>App Team</td>
+                        <td>MOCK-SNOW-INC008</td>
+                        <td>MOCK-JIRA-INC008</td>
+                        <td>MOCK-AZURE-INC008</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC009</td>
+                        <td>Firewall blocking traffic</td>
+                        <td>network</td>
+                        <td>
+                            <span class="severity-badge low">
+                                low
+                            </span>
+                        </td>
+                        <td>Network Team</td>
+                        <td>MOCK-SNOW-INC009</td>
+                        <td>MOCK-JIRA-INC009</td>
+                        <td>MOCK-AZURE-INC009</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC010</td>
+                        <td>Malware detected</td>
+                        <td>security</td>
+                        <td>
+                            <span class="severity-badge low">
+                                low
+                            </span>
+                        </td>
+                        <td>Security Team</td>
+                        <td>MOCK-SNOW-INC010</td>
+                        <td>MOCK-JIRA-INC010</td>
+                        <td>MOCK-AZURE-INC010</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC011</td>
+                        <td>Intermittent connectivity</td>
+                        <td>network</td>
+                        <td>
+                            <span class="severity-badge medium">
+                                medium
+                            </span>
+                        </td>
+                        <td>Network Team</td>
+                        <td>MOCK-SNOW-INC011</td>
+                        <td>MOCK-JIRA-INC011</td>
+                        <td>MOCK-AZURE-INC011</td>
+                    </tr>
+            
+                    <tr>
+                        <td>INC012</td>
+                        <td>Application warning</td>
+                        <td>app</td>
+                        <td>
+                            <span class="severity-badge medium">
+                                medium
+                            </span>
+                        </td>
+                        <td>App Team</td>
+                        <td>MOCK-SNOW-INC012</td>
+                        <td>MOCK-JIRA-INC012</td>
+                        <td>MOCK-AZURE-INC012</td>
+                    </tr>
+            
+                </table>
+            </div>
+
+        </div>
+        </body>
+        </html>
+        
